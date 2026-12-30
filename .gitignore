@@ -1,5 +1,6 @@
-﻿__pycache__/
+__pycache__/
 .venv/
 *.egg-info/
 .pytest_cache/
 .idea/
+demo-output/

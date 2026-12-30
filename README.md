@@ -2,6 +2,12 @@
 
 Sort a messy folder by type or date, safely: `scan` previews, `run --yes` moves, `undo` reverses it.
 
+
+## Demo
+
+```powershell
+uv run python demo.py   # messy folder -> scan -> run --yes -> undo -> --by-date
+```
 ## Install
 
 ```powershell
